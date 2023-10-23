@@ -2,14 +2,18 @@
 **Purpose of library is to reduce the effort to write functions in centralized library which are in daily use**
 Utility methods list:
 
-1- **showToast:** <br />
+- **show Log:**<br />
+Utility method to show Log from ARLogUtil.showLog(message)
+***
+
+- **showToast:** <br />
 Show toast by providing the context and message.
 ***
 
-2- **setViewVisibility:**<br />
+- **setViewVisibility:**<br />
 Utility method to set the visibility of view by providing the flag true/false
 ***
 
-2- **show SnackBar:**<br />
+- **show SnackBar:**<br />
 Utility method to show Snack bar with message
 ***
